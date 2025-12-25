@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+</head>
+
+<body class="bg-gray-100 dark:bg-gray-700 dark:text-white h-screen w-screen flex items-center justify-center">
+
+
+    <div
+        class="w-full max-w-xl rounded-xl border border-gray-200 bg-transparent p-8 shadow-sm dark:border-gray-300 dark:bg-gray-700">
+        <form class="max-w-xl" action="/user/register" method="POST">
+
+            <div class="mb-6">
+                <label for="User_Name" class="block mb-1.5 text-sm font-bold text-heading">User Name</label>
+                <input type="text" id="User_Name"
+                    class="bg-gray-50 border border-gray-300 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 shadow-xs placeholder:text-body dark:text-black"
+                    placeholder="Name" name="username" required />
+            </div>
+
+            <div class="mb-3">
+                <label for="email" class="block mb-1.5 text-sm font-bold text-heading">Email address</label>
+                <input type="email" id="email"
+                    class="bg-gray-50 border border-gray-300 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 shadow-xs placeholder:text-body dark:text-black"
+                    placeholder="Enter Your Email" name="email" required />
+            </div>
+
+            <div class="mb-6">
+                <label for="password" class="block mb-1.5 text-sm font-bold text-heading">Password</label>
+                <input type="password" id="password"
+                    class="bg-gray-50 border border-gray-300 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 shadow-xs placeholder:text-body dark:text-black"
+                    placeholder="Enter Password" name="password" required />
+            </div>
+
+            <div class="md:col-span-2">
+                <button type="submit"
+                    class="inline-flex w-full items-center justify-center rounded-full bg-blue-500 px-5 py-2.5 text-sm font-bold text-white shadow transition hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-offset-2">
+                    Submit
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+</body>
+
+</html>
